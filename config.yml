@@ -1,0 +1,14 @@
+# Money lost by the victim's team and gained by the killer's team, by victim tier.
+# These are starting guesses (B = 30 matches Season 5). Change them as you like.
+kill-values: { S: 60, A: 50, B: 30, C: 40, D: 40, F: 40 }
+opposite-values: { S: 40, A: 40, B: 40, C: 30, D: 50, F: 60 }
+
+placement-prizes: [250, 200, 150, 100, 75, 0]
+
+random-events:
+  interval-minutes: 30   # 0 turns automatic events off
+  duration-minutes: 10
+
+capture-seconds: 30
+egg-range: 200
+hardcore-border: 500

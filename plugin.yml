@@ -1,0 +1,9 @@
+name: MoneySMP
+version: 2.0.0
+main: me.moneysmp.MoneySMP
+api-version: '26.3'
+commands:
+  bal: { description: Team standings, aliases: [balance, baltop] }
+  msmp: { description: Money SMP, usage: "/msmp <join|money|place|event|start|stop|setpoint|setexit|seteggspawn>" }
+permissions:
+  moneysmp.admin: { default: op }
